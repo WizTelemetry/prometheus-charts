@@ -54,6 +54,7 @@ spec:
   - apiGroups:
     - 'monitoring.kubesphere.io'
     resources:
+    - clusterdashboards
     - metrics
     - cluster_metrics
     - node_metrics
@@ -164,6 +165,7 @@ spec:
   - apiGroups:
     - 'monitoring.kubesphere.io'
     resources:
+    - dashboards
     - metrics
     - namespace_metrics
     - workload_metrics
